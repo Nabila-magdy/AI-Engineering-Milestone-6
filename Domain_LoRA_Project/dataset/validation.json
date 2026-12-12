@@ -1,0 +1,802 @@
+[
+    {
+        "instruction": "Help me understand this concept: Give an example of Cybersecurity.",
+        "response": "Using strong passwords and multi-factor authentication helps protect online accounts."
+    },
+    {
+        "instruction": "Help me understand this concept: Give an example of ROM.",
+        "response": "Firmware used to initialize computer hardware can be stored in non-volatile memory."
+    },
+    {
+        "instruction": "Give me a clear educational answer: What is Compiler?",
+        "response": "A compiler is a software tool that translates source code into another form, often machine code."
+    },
+    {
+        "instruction": "Give me a clear educational answer: What is one important benefit of Database?",
+        "response": "Databases support organized data management and efficient information retrieval."
+    },
+    {
+        "instruction": "Provide a concise explanation. Give an example of Database.",
+        "response": "A university database can store student names, identification numbers, and grades."
+    },
+    {
+        "instruction": "Help me understand this concept: What is the main purpose of Python?",
+        "response": "Python is used to develop applications, automate tasks, analyze data, and build machine learning systems."
+    },
+    {
+        "instruction": "Can you explain the following? What is one limitation of RAM?",
+        "response": "RAM is volatile memory, so its contents are lost when the computer is powered off."
+    },
+    {
+        "instruction": "Help me understand this concept: What is one limitation of LAN?",
+        "response": "A LAN normally covers a limited geographical area and requires network administration."
+    },
+    {
+        "instruction": "I am studying computer fundamentals. Give an example of Cybersecurity.",
+        "response": "Using strong passwords and multi-factor authentication helps protect online accounts."
+    },
+    {
+        "instruction": "I am studying computer fundamentals. What is one limitation of Output Devices?",
+        "response": "Output devices may have limited resolution, speed, or output quality."
+    },
+    {
+        "instruction": "Provide a concise explanation. What is the main purpose of RAM?",
+        "response": "RAM provides fast access to data that the CPU needs while programs are running."
+    },
+    {
+        "instruction": "Explain this clearly: What is the main purpose of RAM?",
+        "response": "RAM provides fast access to data that the CPU needs while programs are running."
+    },
+    {
+        "instruction": "I am studying computer fundamentals. What is one important benefit of Database?",
+        "response": "Databases support organized data management and efficient information retrieval."
+    },
+    {
+        "instruction": "Please answer the following question: Give an example of ROM.",
+        "response": "Firmware used to initialize computer hardware can be stored in non-volatile memory."
+    },
+    {
+        "instruction": "Please answer the following question: What is one limitation of LAN?",
+        "response": "A LAN normally covers a limited geographical area and requires network administration."
+    },
+    {
+        "instruction": "Provide a concise explanation. What is one limitation of Database?",
+        "response": "Databases require proper design, maintenance, and security to protect stored information."
+    },
+    {
+        "instruction": "Give a beginner-friendly answer to this question: Give an example of Cybersecurity.",
+        "response": "Using strong passwords and multi-factor authentication helps protect online accounts."
+    },
+    {
+        "instruction": "Can you explain the following? Give an example of Cybersecurity.",
+        "response": "Using strong passwords and multi-factor authentication helps protect online accounts."
+    },
+    {
+        "instruction": "Please answer the following question: What is one limitation of IP Address?",
+        "response": "Incorrect IP configuration can prevent a device from communicating with other network devices."
+    },
+    {
+        "instruction": "Can you explain the following? What is one limitation of Cache Memory?",
+        "response": "Cache memory has limited capacity and is more expensive per unit of storage than main memory."
+    },
+    {
+        "instruction": "Write a simple and accurate answer: Give an example of Database.",
+        "response": "A university database can store student names, identification numbers, and grades."
+    },
+    {
+        "instruction": "Can you explain the following? What is one important benefit of Computer?",
+        "response": "Computers can process large amounts of data quickly and perform repetitive tasks accurately."
+    },
+    {
+        "instruction": "Write a simple and accurate answer: What is one important benefit of File System?",
+        "response": "A file system helps users and applications organize and retrieve stored information."
+    },
+    {
+        "instruction": "Give me a clear educational answer: What is one limitation of LAN?",
+        "response": "A LAN normally covers a limited geographical area and requires network administration."
+    },
+    {
+        "instruction": "Give a beginner-friendly answer to this question: What is Hard Disk?",
+        "response": "A hard disk drive is a non-volatile storage device that stores digital data on magnetic disks."
+    },
+    {
+        "instruction": "What is one limitation of IP Address?",
+        "response": "Incorrect IP configuration can prevent a device from communicating with other network devices."
+    },
+    {
+        "instruction": "Write a simple and accurate answer: What is Hard Disk?",
+        "response": "A hard disk drive is a non-volatile storage device that stores digital data on magnetic disks."
+    },
+    {
+        "instruction": "Provide a concise explanation. What is one limitation of Cache Memory?",
+        "response": "Cache memory has limited capacity and is more expensive per unit of storage than main memory."
+    },
+    {
+        "instruction": "Help me understand this concept: What is one limitation of Cache Memory?",
+        "response": "Cache memory has limited capacity and is more expensive per unit of storage than main memory."
+    },
+    {
+        "instruction": "Can you explain the following? What is one limitation of Computer?",
+        "response": "A computer depends on hardware and software, and it cannot independently understand every real-world situation."
+    },
+    {
+        "instruction": "Explain this clearly: What is one limitation of Cache Memory?",
+        "response": "Cache memory has limited capacity and is more expensive per unit of storage than main memory."
+    },
+    {
+        "instruction": "Explain this clearly: What is one important benefit of Database?",
+        "response": "Databases support organized data management and efficient information retrieval."
+    },
+    {
+        "instruction": "I am studying computer fundamentals. What is one limitation of Cache Memory?",
+        "response": "Cache memory has limited capacity and is more expensive per unit of storage than main memory."
+    },
+    {
+        "instruction": "Please answer the following question: What is Compiler?",
+        "response": "A compiler is a software tool that translates source code into another form, often machine code."
+    },
+    {
+        "instruction": "Can you explain the following? Give an example of ROM.",
+        "response": "Firmware used to initialize computer hardware can be stored in non-volatile memory."
+    },
+    {
+        "instruction": "Give a beginner-friendly answer to this question: What is the main purpose of Python?",
+        "response": "Python is used to develop applications, automate tasks, analyze data, and build machine learning systems."
+    },
+    {
+        "instruction": "Please answer the following question: What is the main purpose of RAM?",
+        "response": "RAM provides fast access to data that the CPU needs while programs are running."
+    },
+    {
+        "instruction": "Write a simple and accurate answer: What is one limitation of Database?",
+        "response": "Databases require proper design, maintenance, and security to protect stored information."
+    },
+    {
+        "instruction": "What is Compiler?",
+        "response": "A compiler is a software tool that translates source code into another form, often machine code."
+    },
+    {
+        "instruction": "Write a simple and accurate answer: What is the main purpose of Algorithm?",
+        "response": "An algorithm describes a systematic method for transforming input into a desired output."
+    },
+    {
+        "instruction": "Can you explain the following? Give an example of Database.",
+        "response": "A university database can store student names, identification numbers, and grades."
+    },
+    {
+        "instruction": "Give me a clear educational answer: What is the main purpose of Python?",
+        "response": "Python is used to develop applications, automate tasks, analyze data, and build machine learning systems."
+    },
+    {
+        "instruction": "Please answer the following question: What is one important benefit of File System?",
+        "response": "A file system helps users and applications organize and retrieve stored information."
+    },
+    {
+        "instruction": "Provide a concise explanation. Give an example of ROM.",
+        "response": "Firmware used to initialize computer hardware can be stored in non-volatile memory."
+    },
+    {
+        "instruction": "What is the main purpose of RAM?",
+        "response": "RAM provides fast access to data that the CPU needs while programs are running."
+    },
+    {
+        "instruction": "Give a beginner-friendly answer to this question: What is one important benefit of File System?",
+        "response": "A file system helps users and applications organize and retrieve stored information."
+    },
+    {
+        "instruction": "Explain this clearly: What is one limitation of Database?",
+        "response": "Databases require proper design, maintenance, and security to protect stored information."
+    },
+    {
+        "instruction": "What is one important benefit of Computer?",
+        "response": "Computers can process large amounts of data quickly and perform repetitive tasks accurately."
+    },
+    {
+        "instruction": "Help me understand this concept: Give an example of Database.",
+        "response": "A university database can store student names, identification numbers, and grades."
+    },
+    {
+        "instruction": "Give me a clear educational answer: What is one limitation of IP Address?",
+        "response": "Incorrect IP configuration can prevent a device from communicating with other network devices."
+    },
+    {
+        "instruction": "Give me a clear educational answer: What is the main purpose of Algorithm?",
+        "response": "An algorithm describes a systematic method for transforming input into a desired output."
+    },
+    {
+        "instruction": "What is one important benefit of Database?",
+        "response": "Databases support organized data management and efficient information retrieval."
+    },
+    {
+        "instruction": "Can you explain the following? What is the main purpose of Python?",
+        "response": "Python is used to develop applications, automate tasks, analyze data, and build machine learning systems."
+    },
+    {
+        "instruction": "Help me understand this concept: What is one important benefit of Database?",
+        "response": "Databases support organized data management and efficient information retrieval."
+    },
+    {
+        "instruction": "Can you explain the following? What is one limitation of IP Address?",
+        "response": "Incorrect IP configuration can prevent a device from communicating with other network devices."
+    },
+    {
+        "instruction": "Give me a clear educational answer: What is Hard Disk?",
+        "response": "A hard disk drive is a non-volatile storage device that stores digital data on magnetic disks."
+    },
+    {
+        "instruction": "Give me a clear educational answer: Give an example of Cybersecurity.",
+        "response": "Using strong passwords and multi-factor authentication helps protect online accounts."
+    },
+    {
+        "instruction": "Write a simple and accurate answer: What is one limitation of LAN?",
+        "response": "A LAN normally covers a limited geographical area and requires network administration."
+    },
+    {
+        "instruction": "Explain this clearly: What is one limitation of IP Address?",
+        "response": "Incorrect IP configuration can prevent a device from communicating with other network devices."
+    },
+    {
+        "instruction": "Explain this clearly: What is the main purpose of Algorithm?",
+        "response": "An algorithm describes a systematic method for transforming input into a desired output."
+    },
+    {
+        "instruction": "Provide a concise explanation. What is one important benefit of Database?",
+        "response": "Databases support organized data management and efficient information retrieval."
+    },
+    {
+        "instruction": "Can you explain the following? What is the main purpose of Algorithm?",
+        "response": "An algorithm describes a systematic method for transforming input into a desired output."
+    },
+    {
+        "instruction": "Provide a concise explanation. What is the main purpose of Algorithm?",
+        "response": "An algorithm describes a systematic method for transforming input into a desired output."
+    },
+    {
+        "instruction": "Provide a concise explanation. What is one limitation of LAN?",
+        "response": "A LAN normally covers a limited geographical area and requires network administration."
+    },
+    {
+        "instruction": "Please answer the following question: What is one important benefit of RAM?",
+        "response": "More RAM allows a computer to handle more active applications and tasks at the same time."
+    },
+    {
+        "instruction": "Can you explain the following? What is one important benefit of RAM?",
+        "response": "More RAM allows a computer to handle more active applications and tasks at the same time."
+    },
+    {
+        "instruction": "Write a simple and accurate answer: What is the main purpose of File System?",
+        "response": "A file system manages file names, directories, storage locations, and access to stored data."
+    },
+    {
+        "instruction": "Provide a concise explanation. What is one important benefit of RAM?",
+        "response": "More RAM allows a computer to handle more active applications and tasks at the same time."
+    },
+    {
+        "instruction": "Give a beginner-friendly answer to this question: What is one limitation of Cache Memory?",
+        "response": "Cache memory has limited capacity and is more expensive per unit of storage than main memory."
+    },
+    {
+        "instruction": "Help me understand this concept: What is one limitation of RAM?",
+        "response": "RAM is volatile memory, so its contents are lost when the computer is powered off."
+    },
+    {
+        "instruction": "I am studying computer fundamentals. What is one limitation of RAM?",
+        "response": "RAM is volatile memory, so its contents are lost when the computer is powered off."
+    },
+    {
+        "instruction": "What is the main purpose of File System?",
+        "response": "A file system manages file names, directories, storage locations, and access to stored data."
+    },
+    {
+        "instruction": "Explain this clearly: Give an example of Cybersecurity.",
+        "response": "Using strong passwords and multi-factor authentication helps protect online accounts."
+    },
+    {
+        "instruction": "Explain this clearly: What is one limitation of Computer?",
+        "response": "A computer depends on hardware and software, and it cannot independently understand every real-world situation."
+    },
+    {
+        "instruction": "Provide a concise explanation. What is one important benefit of Computer?",
+        "response": "Computers can process large amounts of data quickly and perform repetitive tasks accurately."
+    },
+    {
+        "instruction": "I am studying computer fundamentals. What is the main purpose of RAM?",
+        "response": "RAM provides fast access to data that the CPU needs while programs are running."
+    },
+    {
+        "instruction": "Help me understand this concept: What is one limitation of IP Address?",
+        "response": "Incorrect IP configuration can prevent a device from communicating with other network devices."
+    },
+    {
+        "instruction": "Explain this clearly: What is one limitation of Output Devices?",
+        "response": "Output devices may have limited resolution, speed, or output quality."
+    },
+    {
+        "instruction": "Please answer the following question: What is the main purpose of Algorithm?",
+        "response": "An algorithm describes a systematic method for transforming input into a desired output."
+    },
+    {
+        "instruction": "Explain this clearly: What is one limitation of RAM?",
+        "response": "RAM is volatile memory, so its contents are lost when the computer is powered off."
+    },
+    {
+        "instruction": "Give a beginner-friendly answer to this question: Give an example of Database.",
+        "response": "A university database can store student names, identification numbers, and grades."
+    },
+    {
+        "instruction": "I am studying computer fundamentals. What is one important benefit of File System?",
+        "response": "A file system helps users and applications organize and retrieve stored information."
+    },
+    {
+        "instruction": "Help me understand this concept: What is one important benefit of Computer?",
+        "response": "Computers can process large amounts of data quickly and perform repetitive tasks accurately."
+    },
+    {
+        "instruction": "Give a beginner-friendly answer to this question: What is the main purpose of RAM?",
+        "response": "RAM provides fast access to data that the CPU needs while programs are running."
+    },
+    {
+        "instruction": "Help me understand this concept: What is one limitation of Output Devices?",
+        "response": "Output devices may have limited resolution, speed, or output quality."
+    },
+    {
+        "instruction": "What is one limitation of Output Devices?",
+        "response": "Output devices may have limited resolution, speed, or output quality."
+    },
+    {
+        "instruction": "Explain this clearly: Give an example of Database.",
+        "response": "A university database can store student names, identification numbers, and grades."
+    },
+    {
+        "instruction": "Give a beginner-friendly answer to this question: What is the main purpose of File System?",
+        "response": "A file system manages file names, directories, storage locations, and access to stored data."
+    },
+    {
+        "instruction": "Give a beginner-friendly answer to this question: What is one limitation of IP Address?",
+        "response": "Incorrect IP configuration can prevent a device from communicating with other network devices."
+    },
+    {
+        "instruction": "What is one important benefit of RAM?",
+        "response": "More RAM allows a computer to handle more active applications and tasks at the same time."
+    },
+    {
+        "instruction": "What is the main purpose of Algorithm?",
+        "response": "An algorithm describes a systematic method for transforming input into a desired output."
+    },
+    {
+        "instruction": "Explain this clearly: What is one limitation of LAN?",
+        "response": "A LAN normally covers a limited geographical area and requires network administration."
+    },
+    {
+        "instruction": "I am studying computer fundamentals. What is Compiler?",
+        "response": "A compiler is a software tool that translates source code into another form, often machine code."
+    },
+    {
+        "instruction": "Please answer the following question: What is Hard Disk?",
+        "response": "A hard disk drive is a non-volatile storage device that stores digital data on magnetic disks."
+    },
+    {
+        "instruction": "Help me understand this concept: What is the main purpose of RAM?",
+        "response": "RAM provides fast access to data that the CPU needs while programs are running."
+    },
+    {
+        "instruction": "Please answer the following question: What is one important benefit of Computer?",
+        "response": "Computers can process large amounts of data quickly and perform repetitive tasks accurately."
+    },
+    {
+        "instruction": "Please answer the following question: What is one limitation of Database?",
+        "response": "Databases require proper design, maintenance, and security to protect stored information."
+    },
+    {
+        "instruction": "Give a beginner-friendly answer to this question: What is one limitation of LAN?",
+        "response": "A LAN normally covers a limited geographical area and requires network administration."
+    },
+    {
+        "instruction": "Explain this clearly: What is one important benefit of File System?",
+        "response": "A file system helps users and applications organize and retrieve stored information."
+    },
+    {
+        "instruction": "Please answer the following question: What is one limitation of RAM?",
+        "response": "RAM is volatile memory, so its contents are lost when the computer is powered off."
+    },
+    {
+        "instruction": "Please answer the following question: Give an example of Cybersecurity.",
+        "response": "Using strong passwords and multi-factor authentication helps protect online accounts."
+    },
+    {
+        "instruction": "Provide a concise explanation. What is one limitation of IP Address?",
+        "response": "Incorrect IP configuration can prevent a device from communicating with other network devices."
+    },
+    {
+        "instruction": "I am studying computer fundamentals. What is one limitation of Computer?",
+        "response": "A computer depends on hardware and software, and it cannot independently understand every real-world situation."
+    },
+    {
+        "instruction": "I am studying computer fundamentals. What is one limitation of LAN?",
+        "response": "A LAN normally covers a limited geographical area and requires network administration."
+    },
+    {
+        "instruction": "Give a beginner-friendly answer to this question: Give an example of ROM.",
+        "response": "Firmware used to initialize computer hardware can be stored in non-volatile memory."
+    },
+    {
+        "instruction": "What is one limitation of Database?",
+        "response": "Databases require proper design, maintenance, and security to protect stored information."
+    },
+    {
+        "instruction": "Give me a clear educational answer: What is one important benefit of RAM?",
+        "response": "More RAM allows a computer to handle more active applications and tasks at the same time."
+    },
+    {
+        "instruction": "Give me a clear educational answer: What is one important benefit of Computer?",
+        "response": "Computers can process large amounts of data quickly and perform repetitive tasks accurately."
+    },
+    {
+        "instruction": "Give me a clear educational answer: What is one limitation of Output Devices?",
+        "response": "Output devices may have limited resolution, speed, or output quality."
+    },
+    {
+        "instruction": "I am studying computer fundamentals. What is the main purpose of Algorithm?",
+        "response": "An algorithm describes a systematic method for transforming input into a desired output."
+    },
+    {
+        "instruction": "Provide a concise explanation. What is one important benefit of File System?",
+        "response": "A file system helps users and applications organize and retrieve stored information."
+    },
+    {
+        "instruction": "Please answer the following question: What is one limitation of Computer?",
+        "response": "A computer depends on hardware and software, and it cannot independently understand every real-world situation."
+    },
+    {
+        "instruction": "Give me a clear educational answer: What is the main purpose of RAM?",
+        "response": "RAM provides fast access to data that the CPU needs while programs are running."
+    },
+    {
+        "instruction": "Please answer the following question: What is one important benefit of Database?",
+        "response": "Databases support organized data management and efficient information retrieval."
+    },
+    {
+        "instruction": "Can you explain the following? What is the main purpose of RAM?",
+        "response": "RAM provides fast access to data that the CPU needs while programs are running."
+    },
+    {
+        "instruction": "Write a simple and accurate answer: What is one important benefit of Database?",
+        "response": "Databases support organized data management and efficient information retrieval."
+    },
+    {
+        "instruction": "Write a simple and accurate answer: Give an example of ROM.",
+        "response": "Firmware used to initialize computer hardware can be stored in non-volatile memory."
+    },
+    {
+        "instruction": "Help me understand this concept: What is one limitation of Computer?",
+        "response": "A computer depends on hardware and software, and it cannot independently understand every real-world situation."
+    },
+    {
+        "instruction": "Give me a clear educational answer: Give an example of ROM.",
+        "response": "Firmware used to initialize computer hardware can be stored in non-volatile memory."
+    },
+    {
+        "instruction": "Write a simple and accurate answer: What is one important benefit of RAM?",
+        "response": "More RAM allows a computer to handle more active applications and tasks at the same time."
+    },
+    {
+        "instruction": "What is the main purpose of Python?",
+        "response": "Python is used to develop applications, automate tasks, analyze data, and build machine learning systems."
+    },
+    {
+        "instruction": "I am studying computer fundamentals. What is the main purpose of File System?",
+        "response": "A file system manages file names, directories, storage locations, and access to stored data."
+    },
+    {
+        "instruction": "I am studying computer fundamentals. What is one limitation of IP Address?",
+        "response": "Incorrect IP configuration can prevent a device from communicating with other network devices."
+    },
+    {
+        "instruction": "Write a simple and accurate answer: What is one limitation of Cache Memory?",
+        "response": "Cache memory has limited capacity and is more expensive per unit of storage than main memory."
+    },
+    {
+        "instruction": "Give me a clear educational answer: What is one important benefit of File System?",
+        "response": "A file system helps users and applications organize and retrieve stored information."
+    },
+    {
+        "instruction": "Please answer the following question: What is the main purpose of File System?",
+        "response": "A file system manages file names, directories, storage locations, and access to stored data."
+    },
+    {
+        "instruction": "What is one limitation of RAM?",
+        "response": "RAM is volatile memory, so its contents are lost when the computer is powered off."
+    },
+    {
+        "instruction": "Write a simple and accurate answer: What is one limitation of RAM?",
+        "response": "RAM is volatile memory, so its contents are lost when the computer is powered off."
+    },
+    {
+        "instruction": "Can you explain the following? What is one important benefit of Database?",
+        "response": "Databases support organized data management and efficient information retrieval."
+    },
+    {
+        "instruction": "Help me understand this concept: What is one important benefit of File System?",
+        "response": "A file system helps users and applications organize and retrieve stored information."
+    },
+    {
+        "instruction": "Can you explain the following? What is one limitation of Output Devices?",
+        "response": "Output devices may have limited resolution, speed, or output quality."
+    },
+    {
+        "instruction": "Give a beginner-friendly answer to this question: What is one limitation of RAM?",
+        "response": "RAM is volatile memory, so its contents are lost when the computer is powered off."
+    },
+    {
+        "instruction": "Explain this clearly: What is one important benefit of Computer?",
+        "response": "Computers can process large amounts of data quickly and perform repetitive tasks accurately."
+    },
+    {
+        "instruction": "Give a beginner-friendly answer to this question: What is the main purpose of Algorithm?",
+        "response": "An algorithm describes a systematic method for transforming input into a desired output."
+    },
+    {
+        "instruction": "Can you explain the following? What is the main purpose of File System?",
+        "response": "A file system manages file names, directories, storage locations, and access to stored data."
+    },
+    {
+        "instruction": "What is one limitation of Computer?",
+        "response": "A computer depends on hardware and software, and it cannot independently understand every real-world situation."
+    },
+    {
+        "instruction": "What is one limitation of Cache Memory?",
+        "response": "Cache memory has limited capacity and is more expensive per unit of storage than main memory."
+    },
+    {
+        "instruction": "Write a simple and accurate answer: What is one important benefit of Computer?",
+        "response": "Computers can process large amounts of data quickly and perform repetitive tasks accurately."
+    },
+    {
+        "instruction": "Give me a clear educational answer: What is one limitation of RAM?",
+        "response": "RAM is volatile memory, so its contents are lost when the computer is powered off."
+    },
+    {
+        "instruction": "Help me understand this concept: What is one important benefit of RAM?",
+        "response": "More RAM allows a computer to handle more active applications and tasks at the same time."
+    },
+    {
+        "instruction": "Explain this clearly: What is Compiler?",
+        "response": "A compiler is a software tool that translates source code into another form, often machine code."
+    },
+    {
+        "instruction": "Give a beginner-friendly answer to this question: What is Compiler?",
+        "response": "A compiler is a software tool that translates source code into another form, often machine code."
+    },
+    {
+        "instruction": "Give me a clear educational answer: What is one limitation of Computer?",
+        "response": "A computer depends on hardware and software, and it cannot independently understand every real-world situation."
+    },
+    {
+        "instruction": "Can you explain the following? What is one limitation of LAN?",
+        "response": "A LAN normally covers a limited geographical area and requires network administration."
+    },
+    {
+        "instruction": "Provide a concise explanation. What is Compiler?",
+        "response": "A compiler is a software tool that translates source code into another form, often machine code."
+    },
+    {
+        "instruction": "Give an example of ROM.",
+        "response": "Firmware used to initialize computer hardware can be stored in non-volatile memory."
+    },
+    {
+        "instruction": "Give me a clear educational answer: What is one limitation of Cache Memory?",
+        "response": "Cache memory has limited capacity and is more expensive per unit of storage than main memory."
+    },
+    {
+        "instruction": "Provide a concise explanation. What is the main purpose of File System?",
+        "response": "A file system manages file names, directories, storage locations, and access to stored data."
+    },
+    {
+        "instruction": "What is one limitation of LAN?",
+        "response": "A LAN normally covers a limited geographical area and requires network administration."
+    },
+    {
+        "instruction": "Provide a concise explanation. What is Hard Disk?",
+        "response": "A hard disk drive is a non-volatile storage device that stores digital data on magnetic disks."
+    },
+    {
+        "instruction": "Give me a clear educational answer: What is one limitation of Database?",
+        "response": "Databases require proper design, maintenance, and security to protect stored information."
+    },
+    {
+        "instruction": "Please answer the following question: What is the main purpose of Python?",
+        "response": "Python is used to develop applications, automate tasks, analyze data, and build machine learning systems."
+    },
+    {
+        "instruction": "Provide a concise explanation. Give an example of Cybersecurity.",
+        "response": "Using strong passwords and multi-factor authentication helps protect online accounts."
+    },
+    {
+        "instruction": "Please answer the following question: What is one limitation of Output Devices?",
+        "response": "Output devices may have limited resolution, speed, or output quality."
+    },
+    {
+        "instruction": "Give an example of Cybersecurity.",
+        "response": "Using strong passwords and multi-factor authentication helps protect online accounts."
+    },
+    {
+        "instruction": "Give an example of Database.",
+        "response": "A university database can store student names, identification numbers, and grades."
+    },
+    {
+        "instruction": "Write a simple and accurate answer: What is one limitation of Output Devices?",
+        "response": "Output devices may have limited resolution, speed, or output quality."
+    },
+    {
+        "instruction": "Provide a concise explanation. What is one limitation of Computer?",
+        "response": "A computer depends on hardware and software, and it cannot independently understand every real-world situation."
+    },
+    {
+        "instruction": "Give a beginner-friendly answer to this question: What is one limitation of Computer?",
+        "response": "A computer depends on hardware and software, and it cannot independently understand every real-world situation."
+    },
+    {
+        "instruction": "I am studying computer fundamentals. Give an example of Database.",
+        "response": "A university database can store student names, identification numbers, and grades."
+    },
+    {
+        "instruction": "Help me understand this concept: What is Hard Disk?",
+        "response": "A hard disk drive is a non-volatile storage device that stores digital data on magnetic disks."
+    },
+    {
+        "instruction": "I am studying computer fundamentals. What is one limitation of Database?",
+        "response": "Databases require proper design, maintenance, and security to protect stored information."
+    },
+    {
+        "instruction": "Give a beginner-friendly answer to this question: What is one important benefit of Computer?",
+        "response": "Computers can process large amounts of data quickly and perform repetitive tasks accurately."
+    },
+    {
+        "instruction": "I am studying computer fundamentals. What is the main purpose of Python?",
+        "response": "Python is used to develop applications, automate tasks, analyze data, and build machine learning systems."
+    },
+    {
+        "instruction": "Can you explain the following? What is Compiler?",
+        "response": "A compiler is a software tool that translates source code into another form, often machine code."
+    },
+    {
+        "instruction": "Give me a clear educational answer: What is the main purpose of File System?",
+        "response": "A file system manages file names, directories, storage locations, and access to stored data."
+    },
+    {
+        "instruction": "What is Hard Disk?",
+        "response": "A hard disk drive is a non-volatile storage device that stores digital data on magnetic disks."
+    },
+    {
+        "instruction": "Help me understand this concept: What is Compiler?",
+        "response": "A compiler is a software tool that translates source code into another form, often machine code."
+    },
+    {
+        "instruction": "Give a beginner-friendly answer to this question: What is one important benefit of RAM?",
+        "response": "More RAM allows a computer to handle more active applications and tasks at the same time."
+    },
+    {
+        "instruction": "I am studying computer fundamentals. What is one important benefit of RAM?",
+        "response": "More RAM allows a computer to handle more active applications and tasks at the same time."
+    },
+    {
+        "instruction": "Write a simple and accurate answer: What is one limitation of IP Address?",
+        "response": "Incorrect IP configuration can prevent a device from communicating with other network devices."
+    },
+    {
+        "instruction": "Give a beginner-friendly answer to this question: What is one important benefit of Database?",
+        "response": "Databases support organized data management and efficient information retrieval."
+    },
+    {
+        "instruction": "Write a simple and accurate answer: What is one limitation of Computer?",
+        "response": "A computer depends on hardware and software, and it cannot independently understand every real-world situation."
+    },
+    {
+        "instruction": "Can you explain the following? What is Hard Disk?",
+        "response": "A hard disk drive is a non-volatile storage device that stores digital data on magnetic disks."
+    },
+    {
+        "instruction": "Explain this clearly: What is Hard Disk?",
+        "response": "A hard disk drive is a non-volatile storage device that stores digital data on magnetic disks."
+    },
+    {
+        "instruction": "I am studying computer fundamentals. What is Hard Disk?",
+        "response": "A hard disk drive is a non-volatile storage device that stores digital data on magnetic disks."
+    },
+    {
+        "instruction": "Help me understand this concept: What is the main purpose of File System?",
+        "response": "A file system manages file names, directories, storage locations, and access to stored data."
+    },
+    {
+        "instruction": "Explain this clearly: What is the main purpose of Python?",
+        "response": "Python is used to develop applications, automate tasks, analyze data, and build machine learning systems."
+    },
+    {
+        "instruction": "What is one important benefit of File System?",
+        "response": "A file system helps users and applications organize and retrieve stored information."
+    },
+    {
+        "instruction": "Give a beginner-friendly answer to this question: What is one limitation of Output Devices?",
+        "response": "Output devices may have limited resolution, speed, or output quality."
+    },
+    {
+        "instruction": "Please answer the following question: Give an example of Database.",
+        "response": "A university database can store student names, identification numbers, and grades."
+    },
+    {
+        "instruction": "Write a simple and accurate answer: What is Compiler?",
+        "response": "A compiler is a software tool that translates source code into another form, often machine code."
+    },
+    {
+        "instruction": "Provide a concise explanation. What is the main purpose of Python?",
+        "response": "Python is used to develop applications, automate tasks, analyze data, and build machine learning systems."
+    },
+    {
+        "instruction": "Provide a concise explanation. What is one limitation of RAM?",
+        "response": "RAM is volatile memory, so its contents are lost when the computer is powered off."
+    },
+    {
+        "instruction": "Can you explain the following? What is one important benefit of File System?",
+        "response": "A file system helps users and applications organize and retrieve stored information."
+    },
+    {
+        "instruction": "Help me understand this concept: What is the main purpose of Algorithm?",
+        "response": "An algorithm describes a systematic method for transforming input into a desired output."
+    },
+    {
+        "instruction": "I am studying computer fundamentals. What is one important benefit of Computer?",
+        "response": "Computers can process large amounts of data quickly and perform repetitive tasks accurately."
+    },
+    {
+        "instruction": "Please answer the following question: What is one limitation of Cache Memory?",
+        "response": "Cache memory has limited capacity and is more expensive per unit of storage than main memory."
+    },
+    {
+        "instruction": "Write a simple and accurate answer: What is the main purpose of Python?",
+        "response": "Python is used to develop applications, automate tasks, analyze data, and build machine learning systems."
+    },
+    {
+        "instruction": "Can you explain the following? What is one limitation of Database?",
+        "response": "Databases require proper design, maintenance, and security to protect stored information."
+    },
+    {
+        "instruction": "I am studying computer fundamentals. Give an example of ROM.",
+        "response": "Firmware used to initialize computer hardware can be stored in non-volatile memory."
+    },
+    {
+        "instruction": "Explain this clearly: What is the main purpose of File System?",
+        "response": "A file system manages file names, directories, storage locations, and access to stored data."
+    },
+    {
+        "instruction": "Help me understand this concept: What is one limitation of Database?",
+        "response": "Databases require proper design, maintenance, and security to protect stored information."
+    },
+    {
+        "instruction": "Give me a clear educational answer: Give an example of Database.",
+        "response": "A university database can store student names, identification numbers, and grades."
+    },
+    {
+        "instruction": "Explain this clearly: Give an example of ROM.",
+        "response": "Firmware used to initialize computer hardware can be stored in non-volatile memory."
+    },
+    {
+        "instruction": "Provide a concise explanation. What is one limitation of Output Devices?",
+        "response": "Output devices may have limited resolution, speed, or output quality."
+    },
+    {
+        "instruction": "Give a beginner-friendly answer to this question: What is one limitation of Database?",
+        "response": "Databases require proper design, maintenance, and security to protect stored information."
+    },
+    {
+        "instruction": "Write a simple and accurate answer: Give an example of Cybersecurity.",
+        "response": "Using strong passwords and multi-factor authentication helps protect online accounts."
+    },
+    {
+        "instruction": "Write a simple and accurate answer: What is the main purpose of RAM?",
+        "response": "RAM provides fast access to data that the CPU needs while programs are running."
+    },
+    {
+        "instruction": "Explain this clearly: What is one important benefit of RAM?",
+        "response": "More RAM allows a computer to handle more active applications and tasks at the same time."
+    }
+]

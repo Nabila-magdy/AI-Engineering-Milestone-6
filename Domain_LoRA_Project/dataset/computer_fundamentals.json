@@ -1,0 +1,22 @@
+[
+  {
+    "instruction": "What is a computer?",
+    "response": "A computer is an electronic device that receives data, processes it, stores it, and produces information."
+  },
+  {
+    "instruction": "What is RAM?",
+    "response": "RAM stands for Random Access Memory. It is temporary memory used by the computer to store data and programs currently in use."
+  },
+  {
+    "instruction": "What is a CPU?",
+    "response": "CPU stands for Central Processing Unit. It executes instructions and performs calculations to process data."
+  },
+  {
+    "instruction": "What is an operating system?",
+    "response": "An operating system is system software that manages computer hardware and software resources and provides services for applications."
+  },
+  {
+    "instruction": "What is a database?",
+    "response": "A database is an organized collection of data that can be stored, accessed, managed, and updated."
+  }
+]

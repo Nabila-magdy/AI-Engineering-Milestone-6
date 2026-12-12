@@ -1,0 +1,3 @@
+Original examples: 999
+Accepted examples: 427
+Rejected examples: 572

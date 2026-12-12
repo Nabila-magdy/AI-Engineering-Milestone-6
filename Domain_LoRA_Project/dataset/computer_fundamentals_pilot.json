@@ -1,0 +1,402 @@
+[
+    {
+        "instruction": "What is Computer?",
+        "response": "A computer is an electronic device that receives data, processes it, stores it, and produces information."
+    },
+    {
+        "instruction": "Explain Computer in simple words.",
+        "response": "A computer is an electronic device that receives data, processes it, stores it, and produces information."
+    },
+    {
+        "instruction": "Define Computer.",
+        "response": "A computer is an electronic device that receives data, processes it, stores it, and produces information."
+    },
+    {
+        "instruction": "Give a short explanation of Computer.",
+        "response": "A computer is an electronic device that receives data, processes it, stores it, and produces information."
+    },
+    {
+        "instruction": "Describe the main purpose of Computer.",
+        "response": "A computer is an electronic device that receives data, processes it, stores it, and produces information."
+    },
+    {
+        "instruction": "I am a beginner. What should I know about Computer?",
+        "response": "A computer is an electronic device that receives data, processes it, stores it, and produces information."
+    },
+    {
+        "instruction": "Provide a basic explanation of Computer.",
+        "response": "A computer is an electronic device that receives data, processes it, stores it, and produces information."
+    },
+    {
+        "instruction": "What does the term Computer mean in computer fundamentals?",
+        "response": "A computer is an electronic device that receives data, processes it, stores it, and produces information."
+    },
+    {
+        "instruction": "Explain the role of Computer in a computer system.",
+        "response": "A computer is an electronic device that receives data, processes it, stores it, and produces information."
+    },
+    {
+        "instruction": "Summarize the concept of Computer.",
+        "response": "A computer is an electronic device that receives data, processes it, stores it, and produces information."
+    },
+    {
+        "instruction": "What is CPU?",
+        "response": "CPU stands for Central Processing Unit. It executes instructions and performs calculations to process data."
+    },
+    {
+        "instruction": "Explain CPU in simple words.",
+        "response": "CPU stands for Central Processing Unit. It executes instructions and performs calculations to process data."
+    },
+    {
+        "instruction": "Define CPU.",
+        "response": "CPU stands for Central Processing Unit. It executes instructions and performs calculations to process data."
+    },
+    {
+        "instruction": "Give a short explanation of CPU.",
+        "response": "CPU stands for Central Processing Unit. It executes instructions and performs calculations to process data."
+    },
+    {
+        "instruction": "Describe the main purpose of CPU.",
+        "response": "CPU stands for Central Processing Unit. It executes instructions and performs calculations to process data."
+    },
+    {
+        "instruction": "I am a beginner. What should I know about CPU?",
+        "response": "CPU stands for Central Processing Unit. It executes instructions and performs calculations to process data."
+    },
+    {
+        "instruction": "Provide a basic explanation of CPU.",
+        "response": "CPU stands for Central Processing Unit. It executes instructions and performs calculations to process data."
+    },
+    {
+        "instruction": "What does the term CPU mean in computer fundamentals?",
+        "response": "CPU stands for Central Processing Unit. It executes instructions and performs calculations to process data."
+    },
+    {
+        "instruction": "Explain the role of CPU in a computer system.",
+        "response": "CPU stands for Central Processing Unit. It executes instructions and performs calculations to process data."
+    },
+    {
+        "instruction": "Summarize the concept of CPU.",
+        "response": "CPU stands for Central Processing Unit. It executes instructions and performs calculations to process data."
+    },
+    {
+        "instruction": "What is RAM?",
+        "response": "RAM stands for Random Access Memory. It temporarily stores data and programs currently being used by the computer."
+    },
+    {
+        "instruction": "Explain RAM in simple words.",
+        "response": "RAM stands for Random Access Memory. It temporarily stores data and programs currently being used by the computer."
+    },
+    {
+        "instruction": "Define RAM.",
+        "response": "RAM stands for Random Access Memory. It temporarily stores data and programs currently being used by the computer."
+    },
+    {
+        "instruction": "Give a short explanation of RAM.",
+        "response": "RAM stands for Random Access Memory. It temporarily stores data and programs currently being used by the computer."
+    },
+    {
+        "instruction": "Describe the main purpose of RAM.",
+        "response": "RAM stands for Random Access Memory. It temporarily stores data and programs currently being used by the computer."
+    },
+    {
+        "instruction": "I am a beginner. What should I know about RAM?",
+        "response": "RAM stands for Random Access Memory. It temporarily stores data and programs currently being used by the computer."
+    },
+    {
+        "instruction": "Provide a basic explanation of RAM.",
+        "response": "RAM stands for Random Access Memory. It temporarily stores data and programs currently being used by the computer."
+    },
+    {
+        "instruction": "What does the term RAM mean in computer fundamentals?",
+        "response": "RAM stands for Random Access Memory. It temporarily stores data and programs currently being used by the computer."
+    },
+    {
+        "instruction": "Explain the role of RAM in a computer system.",
+        "response": "RAM stands for Random Access Memory. It temporarily stores data and programs currently being used by the computer."
+    },
+    {
+        "instruction": "Summarize the concept of RAM.",
+        "response": "RAM stands for Random Access Memory. It temporarily stores data and programs currently being used by the computer."
+    },
+    {
+        "instruction": "What is ROM?",
+        "response": "ROM stands for Read Only Memory. It stores permanent instructions that are not normally lost when power is turned off."
+    },
+    {
+        "instruction": "Explain ROM in simple words.",
+        "response": "ROM stands for Read Only Memory. It stores permanent instructions that are not normally lost when power is turned off."
+    },
+    {
+        "instruction": "Define ROM.",
+        "response": "ROM stands for Read Only Memory. It stores permanent instructions that are not normally lost when power is turned off."
+    },
+    {
+        "instruction": "Give a short explanation of ROM.",
+        "response": "ROM stands for Read Only Memory. It stores permanent instructions that are not normally lost when power is turned off."
+    },
+    {
+        "instruction": "Describe the main purpose of ROM.",
+        "response": "ROM stands for Read Only Memory. It stores permanent instructions that are not normally lost when power is turned off."
+    },
+    {
+        "instruction": "I am a beginner. What should I know about ROM?",
+        "response": "ROM stands for Read Only Memory. It stores permanent instructions that are not normally lost when power is turned off."
+    },
+    {
+        "instruction": "Provide a basic explanation of ROM.",
+        "response": "ROM stands for Read Only Memory. It stores permanent instructions that are not normally lost when power is turned off."
+    },
+    {
+        "instruction": "What does the term ROM mean in computer fundamentals?",
+        "response": "ROM stands for Read Only Memory. It stores permanent instructions that are not normally lost when power is turned off."
+    },
+    {
+        "instruction": "Explain the role of ROM in a computer system.",
+        "response": "ROM stands for Read Only Memory. It stores permanent instructions that are not normally lost when power is turned off."
+    },
+    {
+        "instruction": "Summarize the concept of ROM.",
+        "response": "ROM stands for Read Only Memory. It stores permanent instructions that are not normally lost when power is turned off."
+    },
+    {
+        "instruction": "What is Operating System?",
+        "response": "An operating system is system software that manages computer hardware and software resources and provides services for applications."
+    },
+    {
+        "instruction": "Explain Operating System in simple words.",
+        "response": "An operating system is system software that manages computer hardware and software resources and provides services for applications."
+    },
+    {
+        "instruction": "Define Operating System.",
+        "response": "An operating system is system software that manages computer hardware and software resources and provides services for applications."
+    },
+    {
+        "instruction": "Give a short explanation of Operating System.",
+        "response": "An operating system is system software that manages computer hardware and software resources and provides services for applications."
+    },
+    {
+        "instruction": "Describe the main purpose of Operating System.",
+        "response": "An operating system is system software that manages computer hardware and software resources and provides services for applications."
+    },
+    {
+        "instruction": "I am a beginner. What should I know about Operating System?",
+        "response": "An operating system is system software that manages computer hardware and software resources and provides services for applications."
+    },
+    {
+        "instruction": "Provide a basic explanation of Operating System.",
+        "response": "An operating system is system software that manages computer hardware and software resources and provides services for applications."
+    },
+    {
+        "instruction": "What does the term Operating System mean in computer fundamentals?",
+        "response": "An operating system is system software that manages computer hardware and software resources and provides services for applications."
+    },
+    {
+        "instruction": "Explain the role of Operating System in a computer system.",
+        "response": "An operating system is system software that manages computer hardware and software resources and provides services for applications."
+    },
+    {
+        "instruction": "Summarize the concept of Operating System.",
+        "response": "An operating system is system software that manages computer hardware and software resources and provides services for applications."
+    },
+    {
+        "instruction": "What is Database?",
+        "response": "A database is an organized collection of data that can be stored, accessed, managed, and updated."
+    },
+    {
+        "instruction": "Explain Database in simple words.",
+        "response": "A database is an organized collection of data that can be stored, accessed, managed, and updated."
+    },
+    {
+        "instruction": "Define Database.",
+        "response": "A database is an organized collection of data that can be stored, accessed, managed, and updated."
+    },
+    {
+        "instruction": "Give a short explanation of Database.",
+        "response": "A database is an organized collection of data that can be stored, accessed, managed, and updated."
+    },
+    {
+        "instruction": "Describe the main purpose of Database.",
+        "response": "A database is an organized collection of data that can be stored, accessed, managed, and updated."
+    },
+    {
+        "instruction": "I am a beginner. What should I know about Database?",
+        "response": "A database is an organized collection of data that can be stored, accessed, managed, and updated."
+    },
+    {
+        "instruction": "Provide a basic explanation of Database.",
+        "response": "A database is an organized collection of data that can be stored, accessed, managed, and updated."
+    },
+    {
+        "instruction": "What does the term Database mean in computer fundamentals?",
+        "response": "A database is an organized collection of data that can be stored, accessed, managed, and updated."
+    },
+    {
+        "instruction": "Explain the role of Database in a computer system.",
+        "response": "A database is an organized collection of data that can be stored, accessed, managed, and updated."
+    },
+    {
+        "instruction": "Summarize the concept of Database.",
+        "response": "A database is an organized collection of data that can be stored, accessed, managed, and updated."
+    },
+    {
+        "instruction": "What is Python?",
+        "response": "Python is a high-level programming language known for its simple syntax and use in software development, automation, and data science."
+    },
+    {
+        "instruction": "Explain Python in simple words.",
+        "response": "Python is a high-level programming language known for its simple syntax and use in software development, automation, and data science."
+    },
+    {
+        "instruction": "Define Python.",
+        "response": "Python is a high-level programming language known for its simple syntax and use in software development, automation, and data science."
+    },
+    {
+        "instruction": "Give a short explanation of Python.",
+        "response": "Python is a high-level programming language known for its simple syntax and use in software development, automation, and data science."
+    },
+    {
+        "instruction": "Describe the main purpose of Python.",
+        "response": "Python is a high-level programming language known for its simple syntax and use in software development, automation, and data science."
+    },
+    {
+        "instruction": "I am a beginner. What should I know about Python?",
+        "response": "Python is a high-level programming language known for its simple syntax and use in software development, automation, and data science."
+    },
+    {
+        "instruction": "Provide a basic explanation of Python.",
+        "response": "Python is a high-level programming language known for its simple syntax and use in software development, automation, and data science."
+    },
+    {
+        "instruction": "What does the term Python mean in computer fundamentals?",
+        "response": "Python is a high-level programming language known for its simple syntax and use in software development, automation, and data science."
+    },
+    {
+        "instruction": "Explain the role of Python in a computer system.",
+        "response": "Python is a high-level programming language known for its simple syntax and use in software development, automation, and data science."
+    },
+    {
+        "instruction": "Summarize the concept of Python.",
+        "response": "Python is a high-level programming language known for its simple syntax and use in software development, automation, and data science."
+    },
+    {
+        "instruction": "What is Hard Disk?",
+        "response": "A hard disk is a storage device used to store data and programs permanently, even when the computer is turned off."
+    },
+    {
+        "instruction": "Explain Hard Disk in simple words.",
+        "response": "A hard disk is a storage device used to store data and programs permanently, even when the computer is turned off."
+    },
+    {
+        "instruction": "Define Hard Disk.",
+        "response": "A hard disk is a storage device used to store data and programs permanently, even when the computer is turned off."
+    },
+    {
+        "instruction": "Give a short explanation of Hard Disk.",
+        "response": "A hard disk is a storage device used to store data and programs permanently, even when the computer is turned off."
+    },
+    {
+        "instruction": "Describe the main purpose of Hard Disk.",
+        "response": "A hard disk is a storage device used to store data and programs permanently, even when the computer is turned off."
+    },
+    {
+        "instruction": "I am a beginner. What should I know about Hard Disk?",
+        "response": "A hard disk is a storage device used to store data and programs permanently, even when the computer is turned off."
+    },
+    {
+        "instruction": "Provide a basic explanation of Hard Disk.",
+        "response": "A hard disk is a storage device used to store data and programs permanently, even when the computer is turned off."
+    },
+    {
+        "instruction": "What does the term Hard Disk mean in computer fundamentals?",
+        "response": "A hard disk is a storage device used to store data and programs permanently, even when the computer is turned off."
+    },
+    {
+        "instruction": "Explain the role of Hard Disk in a computer system.",
+        "response": "A hard disk is a storage device used to store data and programs permanently, even when the computer is turned off."
+    },
+    {
+        "instruction": "Summarize the concept of Hard Disk.",
+        "response": "A hard disk is a storage device used to store data and programs permanently, even when the computer is turned off."
+    },
+    {
+        "instruction": "What is Input Devices?",
+        "response": "Input devices are hardware components used to enter data and instructions into a computer, such as a keyboard and mouse."
+    },
+    {
+        "instruction": "Explain Input Devices in simple words.",
+        "response": "Input devices are hardware components used to enter data and instructions into a computer, such as a keyboard and mouse."
+    },
+    {
+        "instruction": "Define Input Devices.",
+        "response": "Input devices are hardware components used to enter data and instructions into a computer, such as a keyboard and mouse."
+    },
+    {
+        "instruction": "Give a short explanation of Input Devices.",
+        "response": "Input devices are hardware components used to enter data and instructions into a computer, such as a keyboard and mouse."
+    },
+    {
+        "instruction": "Describe the main purpose of Input Devices.",
+        "response": "Input devices are hardware components used to enter data and instructions into a computer, such as a keyboard and mouse."
+    },
+    {
+        "instruction": "I am a beginner. What should I know about Input Devices?",
+        "response": "Input devices are hardware components used to enter data and instructions into a computer, such as a keyboard and mouse."
+    },
+    {
+        "instruction": "Provide a basic explanation of Input Devices.",
+        "response": "Input devices are hardware components used to enter data and instructions into a computer, such as a keyboard and mouse."
+    },
+    {
+        "instruction": "What does the term Input Devices mean in computer fundamentals?",
+        "response": "Input devices are hardware components used to enter data and instructions into a computer, such as a keyboard and mouse."
+    },
+    {
+        "instruction": "Explain the role of Input Devices in a computer system.",
+        "response": "Input devices are hardware components used to enter data and instructions into a computer, such as a keyboard and mouse."
+    },
+    {
+        "instruction": "Summarize the concept of Input Devices.",
+        "response": "Input devices are hardware components used to enter data and instructions into a computer, such as a keyboard and mouse."
+    },
+    {
+        "instruction": "What is Output Devices?",
+        "response": "Output devices are hardware components that present processed information to the user, such as a monitor and printer."
+    },
+    {
+        "instruction": "Explain Output Devices in simple words.",
+        "response": "Output devices are hardware components that present processed information to the user, such as a monitor and printer."
+    },
+    {
+        "instruction": "Define Output Devices.",
+        "response": "Output devices are hardware components that present processed information to the user, such as a monitor and printer."
+    },
+    {
+        "instruction": "Give a short explanation of Output Devices.",
+        "response": "Output devices are hardware components that present processed information to the user, such as a monitor and printer."
+    },
+    {
+        "instruction": "Describe the main purpose of Output Devices.",
+        "response": "Output devices are hardware components that present processed information to the user, such as a monitor and printer."
+    },
+    {
+        "instruction": "I am a beginner. What should I know about Output Devices?",
+        "response": "Output devices are hardware components that present processed information to the user, such as a monitor and printer."
+    },
+    {
+        "instruction": "Provide a basic explanation of Output Devices.",
+        "response": "Output devices are hardware components that present processed information to the user, such as a monitor and printer."
+    },
+    {
+        "instruction": "What does the term Output Devices mean in computer fundamentals?",
+        "response": "Output devices are hardware components that present processed information to the user, such as a monitor and printer."
+    },
+    {
+        "instruction": "Explain the role of Output Devices in a computer system.",
+        "response": "Output devices are hardware components that present processed information to the user, such as a monitor and printer."
+    },
+    {
+        "instruction": "Summarize the concept of Output Devices.",
+        "response": "Output devices are hardware components that present processed information to the user, such as a monitor and printer."
+    }
+]
